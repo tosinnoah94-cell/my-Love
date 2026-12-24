@@ -1,0 +1,6 @@
+{
+  "name": "Yours, Always",
+  "description": "An intimate, personalizable editorial love letter, memory gallery, and date-night keepsake crafted for your girlfriend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
